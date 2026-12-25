@@ -1,0 +1,38 @@
+{
+ "list": [
+  {
+   "name": "Agence landaise pour l'informatique (Alpi)",
+   "area": "Landes, Tarn-et-Garonne",
+   "n": 311,
+   "block": 308
+  },
+  {
+   "name": "SMICA",
+   "area": "Aveyron",
+   "n": 188,
+   "block": 188
+  },
+  {
+   "name": "Gironde Numérique",
+   "area": "Gironde",
+   "n": 147,
+   "block": 147
+  },
+  {
+   "name": "ATD 16",
+   "area": "Charente",
+   "n": 77,
+   "block": 73
+  },
+  {
+   "name": "Gers Numérique",
+   "area": "Gers",
+   "n": 76,
+   "block": 76
+  }
+ ],
+ "five": {
+  "n": 799,
+  "block": 792
+ }
+}

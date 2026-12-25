@@ -1,0 +1,327 @@
+{
+ "measured": "2026-12-25",
+ "domains_asked": 92776,
+ "dns_no_answer": 148,
+ "batiment": {
+  "list": 54547,
+  "skipped": {
+   "free": 32147,
+   "gone": 94,
+   "shared": 520,
+   "unknown": 18,
+   "nomail": 31,
+   "no address": 5
+  },
+  "n": 21732,
+  "none": 11456,
+  "watch": 7234,
+  "block": 3042,
+  "open": 18690,
+  "open_pct": 86.0,
+  "trades": {
+   "Bureaux d’études": {
+    "n": 1101,
+    "none": 518,
+    "watch": 394,
+    "block": 189,
+    "open": 912,
+    "open_pct": 82.8
+   },
+   "Plombiers": {
+    "n": 1810,
+    "none": 976,
+    "watch": 570,
+    "block": 264,
+    "open": 1546,
+    "open_pct": 85.4
+   },
+   "Maçons": {
+    "n": 945,
+    "none": 524,
+    "watch": 285,
+    "block": 136,
+    "open": 809,
+    "open_pct": 85.6
+   },
+   "Électriciens": {
+    "n": 2405,
+    "none": 1253,
+    "watch": 812,
+    "block": 340,
+    "open": 2065,
+    "open_pct": 85.9
+   },
+   "Entreprises d’isolation": {
+    "n": 641,
+    "none": 323,
+    "watch": 243,
+    "block": 75,
+    "open": 566,
+    "open_pct": 88.3
+   },
+   "Charpentiers": {
+    "n": 609,
+    "none": 320,
+    "watch": 184,
+    "block": 105,
+    "open": 504,
+    "open_pct": 82.8
+   },
+   "Chauffagistes, climatisation": {
+    "n": 3203,
+    "none": 1582,
+    "watch": 1214,
+    "block": 407,
+    "open": 2796,
+    "open_pct": 87.3
+   },
+   "Plâtriers": {
+    "n": 768,
+    "none": 424,
+    "watch": 240,
+    "block": 104,
+    "open": 664,
+    "open_pct": 86.5
+   },
+   "Architectes": {
+    "n": 2024,
+    "none": 1232,
+    "watch": 585,
+    "block": 207,
+    "open": 1817,
+    "open_pct": 89.8
+   },
+   "Couvreurs": {
+    "n": 882,
+    "none": 486,
+    "watch": 267,
+    "block": 129,
+    "open": 753,
+    "open_pct": 85.4
+   },
+   "Menuisiers bois et PVC": {
+    "n": 2735,
+    "none": 1447,
+    "watch": 902,
+    "block": 386,
+    "open": 2349,
+    "open_pct": 85.9
+   },
+   "Peintres et vitriers": {
+    "n": 743,
+    "none": 410,
+    "watch": 217,
+    "block": 116,
+    "open": 627,
+    "open_pct": 84.4
+   },
+   "Menuisiers métal, serruriers": {
+    "n": 736,
+    "none": 380,
+    "watch": 232,
+    "block": 124,
+    "open": 612,
+    "open_pct": 83.2
+   }
+  },
+  "sizes": {
+   "10 à 19": {
+    "n": 4658,
+    "none": 2481,
+    "watch": 1455,
+    "block": 722,
+    "open": 3936,
+    "open_pct": 84.5
+   },
+   "20 à 49": {
+    "n": 2777,
+    "none": 1350,
+    "watch": 880,
+    "block": 547,
+    "open": 2230,
+    "open_pct": 80.3
+   },
+   "1 à 2": {
+    "n": 2875,
+    "none": 1558,
+    "watch": 1026,
+    "block": 291,
+    "open": 2584,
+    "open_pct": 89.9
+   },
+   "6 à 9": {
+    "n": 3908,
+    "none": 2157,
+    "watch": 1184,
+    "block": 567,
+    "open": 3341,
+    "open_pct": 85.5
+   },
+   "3 à 5": {
+    "n": 3691,
+    "none": 1974,
+    "watch": 1257,
+    "block": 460,
+    "open": 3231,
+    "open_pct": 87.5
+   },
+   "0": {
+    "n": 131,
+    "none": 81,
+    "watch": 39,
+    "block": 11,
+    "open": 120,
+    "open_pct": 91.6
+   }
+  },
+  "spf": {
+   "strict": 9267,
+   "soft": 11032,
+   "none": 568,
+   "neutral": 813,
+   "redirect": 20,
+   "broken": 29,
+   "open": 3
+  }
+ },
+ "mairies": {
+  "list": 35811,
+  "skipped": {
+   "free": 18013,
+   "unknown": 31,
+   "no address": 433,
+   "shared": 676,
+   "gone": 30,
+   "nomail": 14
+  },
+  "n": 16614,
+  "none": 6856,
+  "watch": 5268,
+  "block": 4490,
+  "open": 12124,
+  "open_pct": 73.0
+ },
+ "tourisme": {
+  "hotel": {
+   "skipped": {
+    "nomail": 984,
+    "gone": 108,
+    "unknown": 25,
+    "free": 1
+   },
+   "n": 6671,
+   "none": 3343,
+   "watch": 2408,
+   "block": 920,
+   "open": 5751,
+   "open_pct": 86.2
+  },
+  "camping": {
+   "skipped": {
+    "nomail": 576,
+    "gone": 55,
+    "unknown": 19
+   },
+   "n": 4317,
+   "none": 1842,
+   "watch": 1946,
+   "block": 529,
+   "open": 3788,
+   "open_pct": 87.7
+  },
+  "restaurant": {
+   "skipped": {
+    "nomail": 2478,
+    "gone": 482,
+    "unknown": 50
+   },
+   "n": 9105,
+   "none": 4323,
+   "watch": 3917,
+   "block": 865,
+   "open": 8240,
+   "open_pct": 90.5
+  },
+  "chambre": {
+   "skipped": {
+    "nomail": 1170,
+    "gone": 233,
+    "free": 2,
+    "unknown": 29
+   },
+   "n": 4619,
+   "none": 2462,
+   "watch": 1845,
+   "block": 312,
+   "open": 4307,
+   "open_pct": 93.2
+  }
+ },
+ "hosts": {
+  "Microsoft 365": {
+   "n": 12803,
+   "none": 7026,
+   "watch": 3342,
+   "block": 2435,
+   "open": 10368,
+   "open_pct": 81.0
+  },
+  "Google Workspace": {
+   "n": 2819,
+   "none": 1681,
+   "watch": 873,
+   "block": 265,
+   "open": 2554,
+   "open_pct": 90.6
+  },
+  "IONOS": {
+   "n": 1751,
+   "none": 82,
+   "watch": 1627,
+   "block": 42,
+   "open": 1709,
+   "open_pct": 97.6
+  },
+  "Gandi": {
+   "n": 692,
+   "none": 38,
+   "watch": 631,
+   "block": 23,
+   "open": 669,
+   "open_pct": 96.7
+  },
+  "OVH": {
+   "n": 6521,
+   "none": 4760,
+   "watch": 1407,
+   "block": 354,
+   "open": 6167,
+   "open_pct": 94.6
+  },
+  "Hostinger": {
+   "n": 237,
+   "none": 14,
+   "watch": 218,
+   "block": 5,
+   "open": 232,
+   "open_pct": 97.9
+  },
+  "Infomaniak": {
+   "n": 644,
+   "none": 249,
+   "watch": 70,
+   "block": 325,
+   "open": 319,
+   "open_pct": 49.5
+  },
+  "Orange": {
+   "n": 383,
+   "none": 7,
+   "watch": 7,
+   "block": 369,
+   "open": 14,
+   "open_pct": 3.7
+  }
+ },
+ "hosts_domains": 37410
+}
